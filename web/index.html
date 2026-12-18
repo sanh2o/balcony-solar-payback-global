@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balcony Solar Payback · Global (6 Cities)</title>
+<meta name="description" content="What does an 800 W balcony solar railing kit earn in Berlin, Mumbai, Pune, Tokyo, Toronto, and New York? ERA5 irradiance, canyon shading, self-consumption, and payback.">
+<link rel="canonical" href="https://sanh2o.github.io/balcony-solar-payback-global/">
+<meta property="og:title" content="Balcony Solar Payback · Global (6 Cities)">
+<meta property="og:description" content="Comparing 800 W plug-in balcony solar kits across Berlin, Mumbai, Pune, Tokyo, Toronto, and New York using ERA5 2020–2024 solar and tariff data.">
+<meta property="og:image" content="https://sanh2o.github.io/balcony-solar-payback-global/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">Open study · urban solar · 6 global cities</div>
+    <h1>What does an 800 W balcony solar kit actually earn?</h1>
+    <p class="thesis">Germany plugged in more than a million balcony solar kits (<i>Balkonkraftwerke</i>)—mostly mounted vertically on apartment railings with zero feed-in compensation. We combined 5 years of <b>ERA5 hourly irradiance and temperature</b> with balcony azimuth, vertical vs. angled tilt, urban-canyon shading, and apartment daytime base loads across six global cities.</p>
+    <div class="callout">Because uncompensated export earns zero, payback depends as much on your <b>daytime appliance base load and utility tariff</b> as on sunshine. Test tilt, shading, and plug-in batteries in the <a href="calculator.html">calculator</a>.</div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card">
+        <h3>Simple payback (90° flush railing, 800 W kit)</h3>
+        <p class="small">Years to recover kit cost from self-consumed electricity alone (zero export tariff).</p>
+        <div id="payback-chart"></div>
+      </div>
+      <div class="card">
+        <h3>Annual CO₂ avoided per kit</h3>
+        <p class="small">Self-consumed kWh multiplied by regional grid carbon intensity.</p>
+        <div id="co2-chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Six apartment markets (monthly kWh used vs. generated)</h2>
+    <div class="legend"><span><i style="background:#B58129"></i>generated kWh</span><span><i style="background:#1A6B6D"></i>self-consumed kWh</span></div>
+    <div id="cards" class="grid g3"></div>
+  </section>
+
+  <section>
+    <h2>What the calculations show</h2>
+    <div id="findings" class="grid g3"></div>
+  </section>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/index.js"></script>
+</body>
+</html>

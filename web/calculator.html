@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculator · Balcony Solar Payback Global</title>
+<meta name="description" content="Interactive balcony solar tilt, azimuth, shading, battery storage, and payback calculator across 6 cities.">
+<link rel="canonical" href="https://sanh2o.github.io/balcony-solar-payback-global/calculator.html">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap calc">
+  <aside class="side card">
+    <div class="ctl"><label for="c">City</label><select id="c"></select></div>
+    <div id="params"></div>
+    <button id="reset" class="btn ghost" style="width:100%;margin-top:8px">Reset defaults</button>
+  </aside>
+  <section>
+    <div class="kicker">Balcony solar calculator</div>
+    <h1 id="title">Berlin</h1>
+    <p class="thesis" id="lede"></p>
+    <div id="kpis" class="kpis" style="margin:14px 0"></div>
+    <div class="card panel">
+      <h3>Monthly generated vs. self-consumed electricity (kWh)</h3>
+      <div class="sub">ERA5 2020–2024 climate transposed to balcony tilt, azimuth, and canyon horizon shade.</div>
+      <div id="month-chart"></div>
+    </div>
+    <div class="card panel" style="margin-top:16px">
+      <h3>Quick trade-offs on this balcony</h3>
+      <div class="tbl"><table><thead><tr><th>Option</th><th>Tilt</th><th>Battery</th><th class="n">Self-used kWh/yr</th><th class="n">CapEx</th><th class="n">Payback</th></tr></thead><tbody id="compare-rows"></tbody></table></div>
+    </div>
+  </section>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/calc.js"></script>
+</body>
+</html>

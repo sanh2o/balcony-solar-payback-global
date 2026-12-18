@@ -1,0 +1,13 @@
+city,name,tilt_deg,annual_ghi,gen_kwh_yr,self_kwh_yr,self_share_pct,capex_usd,savings_usd_yr,payback_yr,npv_usd,co2_kg_yr,verdict
+berlin,Berlin,90,1147,541,364,67,562,142,4.0,774,138,fast-payback
+berlin,Berlin,35,1147,733,375,51,562,146,3.9,813,142,fast-payback
+mumbai,Mumbai,90,1877,600,438,73,381,51,7.4,101,311,viable
+mumbai,Mumbai,35,1877,1051,460,44,381,54,7.1,125,327,viable
+pune,Pune,90,1907,603,445,74,381,56,6.9,143,316,viable
+pune,Pune,35,1907,1067,460,43,381,58,6.6,161,327,viable
+tokyo,Tokyo,90,1462,614,460,75,627,109,5.7,404,207,viable
+tokyo,Tokyo,35,1462,911,460,51,627,109,5.7,404,207,viable
+toronto,Toronto,90,1427,627,433,69,612,51,11.9,-127,17,slow-payback
+toronto,Toronto,35,1427,904,442,49,612,52,11.7,-117,18,slow-payback
+nyc,New York,90,1487,650,460,71,720,124,5.8,451,133,viable
+nyc,New York,35,1487,937,460,49,720,124,5.8,452,133,viable
